@@ -76,13 +76,10 @@ The dataset includes:
 3. Use filters to explore insights
 
 ---
-
 ## 🌐 Connect with Me
 
 Let’s connect on LinkedIn and grow together 🚀
-## 🌐 Connect with Me
-
-🔗 [LinkedIn]([https://www.linkedin.com/in/your-username/](https://www.linkedin.com/in/himani-kotnala-30a532311/))
+🔗 [LinkedIn Profile](https://www.linkedin.com/in/himani-kotnala-30a532311/)
 
 ---
 
